@@ -1,4 +1,3 @@
-
 local key = script_key
 local version = getgenv().NebulaVersion
 
@@ -18,6 +17,10 @@ local loaderUrl
 
 if gameId == 10769552054 then
     loaderUrl = "https://api.luarmor.net/files/v4/loaders/f6d03af5ffebfa6c62e244bdeb26f40b.lua"
+
+elseif gameId == 5664710936 then
+    -- Ce jeu charge toujours ce script, peu importe la version choisie
+    loaderUrl = "https://api.luarmor.net/files/v4/loaders/25e5f85efff36257b72b265c459c64c2.lua"
 
 elseif version == "Lite" then
     loaderUrl = "https://api.luarmor.net/files/v4/loaders/c8a1070ff0cf39d90eb9fc25d88397fc.lua"
