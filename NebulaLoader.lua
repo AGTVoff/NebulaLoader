@@ -18,8 +18,8 @@ local loaderUrl
 if gameId == 10769552054 then
     loaderUrl = "https://api.luarmor.net/files/v4/loaders/f6d03af5ffebfa6c62e244bdeb26f40b.lua"
 
-elseif gameId == 5664710936 then
-    -- Ce jeu charge toujours ce script, peu importe la version choisie
+elseif gameId == 5664710936 or gameId == 10451479488 then
+    -- These games always load the same script, regardless of selected version
     loaderUrl = "https://api.luarmor.net/files/v4/loaders/25e5f85efff36257b72b265c459c64c2.lua"
 
 elseif version == "Lite" then
